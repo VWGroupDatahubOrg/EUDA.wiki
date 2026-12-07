@@ -1,7 +1,7 @@
-# Volkswagen Group EU Data Act
+# Volkswagen Group EU Data Act Solution
 
 Welcome to the official documentation of the
-Volkswagen Group EU Data Act solution.
+Volkswagen Group EU Data Act solution for the Brands Audi, VW Passenger Cars, VW Commercial Vehicles, Skoda, Seat & Cupra, Bentley, VW Group Charging Solutions and MAN.
 
 This wiki provides information for private vehicle
 users and developers who want to access and use
