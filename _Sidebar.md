@@ -32,8 +32,8 @@
 
 **Data Provisioning**
 - [Data Delivery Methods](Data-Delivery-Methods)
-- [Continuous Data Delivery](Continuous-Data-Delivery via file)
-- [Continuous Data Delivery](Continuous-Data-Delivery via REST API)
+- [Continuous Data Delivery File](Continuous-Data-Delivery via file)
+- [Continuous Data Delivery REST](Continuous-Data-Delivery via REST API)
 - [Historic Data Delivery](Historic-Data-Delivery via file)
 <br>
 
