@@ -51,7 +51,6 @@ Volkswagen Group EU Data Act Solution.
 - **User Eligibility & Authentication** – Who is entitled to access vehicle data and how is access authorized?
 - **Data Provisioning** – How is vehicle data provided and what delivery methods are available?
 - **Vehicle Data API** – Accessing vehicle data through REST APIs
-- **Vehicle Data Stream** – Receiving vehicle data through streaming services
 - **Best Practices** – Recommendations for efficient and reliable integrations
 - **FAQ** – Frequently asked questions
 
