@@ -1,39 +1,72 @@
-# Welcome to the Volkswagen Group Data Hub
+# Volkswagen Group EU Data Act Solution
 
-> 🚧 **Work in Progress**
+## Welcome to the Official Documentation
+
+> 🚧 **WORK IN PROGRESS**
 >
 > This documentation is currently under development.
-> Some sections may be incomplete, subject to change,
-> or not yet available.
+> Content may be incomplete, subject to change, or
+> temporarily unavailable.
 >
-> We are continuously working to improve the content
-> and provide additional guidance.
+> We are continuously expanding and improving this wiki
+> to support developers and users of our solution.
 
-## Introduction
+## About the EU Data Act Solution
 
-Welcome to the Volkswagen Group Data Hub documentation.
+Welcome to the documentation of the Volkswagen Group
+EU Data Act Solution.
 
-This wiki is intended to help developers understand
-and integrate Volkswagen Group vehicle data services
-into their applications.
+This solution provides a common, cross-brand approach
+to accessing vehicle and related service data in
+accordance with the European Union Data Act
+(Regulation (EU) 2023/2854).
 
-Our goal is to provide clear documentation, practical
-examples, and guidance for developers working with
-our APIs.
+The solution is provided on behalf of the participating
+Volkswagen Group brands:
 
-## What you'll find here
+- Volkswagen Passenger Cars
+- Volkswagen Commercial Vehicles
+- Audi
+- Škoda
+- SEAT
+- CUPRA
+- Bentley
+- MAN
+- Elli (Volkswagen Group Charging)
 
-- **Getting Started** – First steps and prerequisites
-- **Authentication** – How to access our APIs
-- **Vehicle Data API** – Accessing vehicle data
-- **Vehicle Data Stream** – Streaming vehicle data
-- **Best Practices** – Recommendations for integrations
+The platform is operated by Volkswagen Group Info
+Services AG on behalf of the participating brands.
+
+## Purpose of This Documentation
+
+This wiki provides technical information and guidance
+for developers and third parties integrating with the
+Volkswagen Group EU Data Act Solution.
+
+# What you'll find here
+<br>
+
+- **Understanding the EU Data Act** – What is the EU Data Act and what does it mean for vehicle data access?
+- **Available Vehicle Data** – What data can I access for my vehicle?
+- **User Eligibility & Authentication** – Who is entitled to access vehicle data and how is access authorized?
+- **Data Provisioning** – How is vehicle data provided and what delivery methods are available?
+- **Vehicle Data API** – Accessing vehicle data through REST APIs
+- **Vehicle Data Stream** – Receiving vehicle data through streaming services
+- **Best Practices** – Recommendations for efficient and reliable integrations
 - **FAQ** – Frequently asked questions
 
-## Documentation Status
+<br>
+## Important Notice
 
-🚧 This wiki is being built incrementally.
+The availability of data, supported vehicles, and
+technical capabilities may vary between participating
+brands, vehicle models, and connected services.
 
-New content will be added as it becomes available.
+Please refer to the relevant documentation for
+brand-specific details.
 
-Thank you for your patience and 
+---
+
+**Documentation Status:** 🚧 Work in Progress
+
+This wiki will be updated and expanded continuously.
