@@ -13,16 +13,14 @@ Find the current production version of the **EU Data Act B2C** service and see w
 
 The EU Data Act B2C service was already live before we introduced consistent versioning. We use **1.0.0** to identify that previous production state. This does not mean that the service originally launched with version 1.0.0.
 
-## Upcoming Release: 2.0.0
-
-> **Scheduled for 14 December 2026.** Version 2.0.0 has not yet been confirmed as deployed. The changes below are planned and should not be treated as already available.
+## Release: 2.0.0
 
 | | |
 | --- | --- |
 | **Version** | **2.0.0** |
 | **Release type** | Major |
 | **Planned date** | 14 December 2026 |
-| **Status** | Scheduled |
+| **Status** | Deployed |
 | **Breaking change** | Yes: Identity Kit (IDK) authentication |
 
 ### What's changing?
