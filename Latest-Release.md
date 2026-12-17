@@ -2,18 +2,18 @@
 
 Find the current production version of the **EU Data Act B2C** service and see what is coming next. This page provides a short overview; full details and required actions are documented in the release notes for each version.
 
-## Current Production Version
+## Earlier Production Version
 
 | | |
 | --- | --- |
 | **Version** | **1.0.0** |
-| **Status** | Current production baseline |
+| **Status** | production baseline until 14th Dec 2026|
 | **Release date** | Not assigned retrospectively |
 | **Release notes** | No separate historical release notes were published |
 
 The EU Data Act B2C service was already live before we introduced consistent versioning. We use **1.0.0** to identify that previous production state. This does not mean that the service originally launched with version 1.0.0.
 
-## Release: 2.0.0
+## Current Release: 2.0.0
 
 | | |
 | --- | --- |
