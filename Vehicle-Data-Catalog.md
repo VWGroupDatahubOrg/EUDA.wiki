@@ -46,7 +46,7 @@ Explore the documented Continuous Vehicle Data points using:
 
 The catalog contains the same information as the official Continuous Data Dictionary, presented in a more accessible and developer-friendly format.
 
-In the meantime, the complete Continuous Data Dictionary remains available on the [official Volkswagen Group EU Data Act website](https://eu-data-act.vwgroup-datahub.com/de/en/service/data-dictionary.html).
+The complete Continuous Data Dictionary remains available on the [official Volkswagen Group EU Data Act website](https://eu-data-act.vwgroup-datahub.com/de/en/service/data-dictionary.html).
 
 ## Understanding Data Availability
 
