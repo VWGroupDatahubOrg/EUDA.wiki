@@ -31,7 +31,20 @@ The interactive catalog provides the following capabilities:
 - **View details** including descriptions, measurement units and technical data types.
 - **Download the complete catalog as JSON** for automated processing and integration.
 
-The interactive HTML catalog and JSON download will be linked here once their public hosting is available.
+## Explore the Continuous Vehicle Data Catalog
+
+**Current version: 2.0.0**
+
+🔎 **https://vwgroupdatahuborg.github.io/EUDA/vehicle-data-catalog/continuous/**
+
+Explore the documented Continuous Vehicle Data points using:
+
+- Full-text search by data point name, identifier or description
+- Filters for Data Clusters and user configuration requirements
+- Detailed information about individual data points
+- Machine-readable JSON download for developers and open-source integrations
+
+The catalog contains the same information as the official Continuous Data Dictionary, presented in a more accessible and developer-friendly format.
 
 In the meantime, the complete Continuous Data Dictionary remains available on the [official Volkswagen Group EU Data Act website](https://eu-data-act.vwgroup-datahub.com/de/en/service/data-dictionary.html).
 
