@@ -1,51 +1,59 @@
 # Latest Release
 
-Find the current production version of the **EU Data Act B2C** service and see what is coming next. This page provides a short overview; full details and required actions are documented in the release notes for each version.
+Find the current production version of the **EU Data Act B2C** service and a short overview of recent changes. Full details and required actions are documented in the release notes for each version.
 
-## Earlier Production Version
+## Current Production Version
 
 | | |
 | --- | --- |
-| **Version** | **1.0.0** |
-| **Status** | production baseline until 14th Dec 2026|
-| **Release date** | Not assigned retrospectively |
-| **Release notes** | No separate historical release notes were published |
+| **Version** | **2.0.1** |
+| **Release type** | Patch |
+| **Release date** | 15 December 2026 |
+| **Status** | Live |
+| **Breaking change** | No |
 
-The EU Data Act B2C service was already live before we introduced consistent versioning. We use **1.0.0** to identify that previous production state. This does not mean that the service originally launched with version 1.0.0.
+### What's changing?
 
-## Current Release: 2.0.0
+**Improved continuous data delivery**
+
+We have implemented the first architectural changes to our continuous data delivery, which takes place every 15 minutes. As a result, we no longer expect any relevant delay between the time vehicle data reaches our backend and the time it is made available to you.
+
+### Do I need to take action?
+
+No action is required.
+
+**[Read the full Release Notes for version 2.0.1](Release%E2%80%90Notes%E2%80%902.0.1)** for the complete description and impact.
+
+## Previous Release: 2.0.0
 
 | | |
 | --- | --- |
 | **Version** | **2.0.0** |
 | **Release type** | Major |
-| **Planned date** | 14 December 2026 |
-| **Status** | Deployed |
+| **Release date** | 14 December 2026 |
 | **Breaking change** | Yes: Identity Kit (IDK) authentication |
-
-### What's changing?
 
 **Increased availability of Continuous Data**
 
-Additional continuous vehicle data points will become available for eligible **single-user vehicles**, meaning one registered primary user and no additional registered users. The affected data points are identified in the [Data Dictionary](https://eu-data-act.vwgroup-datahub.com/de/en/service/data-dictionary.html) with the condition **“Single-user vehicle.”**
+Additional continuous vehicle data points are available for eligible **single-user vehicles**, meaning one registered primary user and no additional registered users. The affected data points are identified in the [Data Dictionary](https://eu-data-act.vwgroup-datahub.com/de/en/service/data-dictionary.html) with the condition **"Single-user vehicle."**
 
-To receive the additional data after the release, eligible users must **end their existing continuous data subscription and create a new one**. The expanded availability does not automatically apply to existing subscriptions. This change applies to **Continuous Data**, not Historical Data.
+To receive the additional data, eligible users must **end their existing continuous data subscription and create a new one**. The expanded availability does not automatically apply to existing subscriptions. This change applies to **Continuous Data**, not Historical Data.
 
 **Identity Kit (IDK) breaking change**
 
-Changes to the authentication process may affect existing open-source integrations. Integrations that rely on the previous authentication behavior may require adjustments after version 2.0.0 is released.
+Changes to the authentication process may affect existing open-source integrations. Integrations that rely on the previous authentication behavior may require adjustments.
 
-### Do I need to take action?
+**[Read the full Release Notes for version 2.0.0](Release%E2%80%90Notes%E2%80%902.0.0)** for the complete description, impact and actions required.
 
-- **If you want the additional Continuous Data:** After the confirmed release, check that your vehicle meets the single-user condition, end your existing subscription and create a new one.
-- **If you use an open-source integration:** Check for compatibility information and updates from the integration's maintainer. Adjustments may be necessary.
-- **If neither change affects you:** No action is required solely because version 2.0.0 is planned.
+## Version History
 
-**[Read the full Release Notes for version 2.0.0](Release‐Notes‐2.0.0)** for the complete description, impact and actions required.
+| Version | Release type | Release date | Release notes |
+| --- | --- | --- | --- |
+| **2.0.1** | Patch | 15 December 2026 | [Release Notes 2.0.1](Release%E2%80%90Notes%E2%80%902.0.1) |
+| **2.0.0** | Major | 14 December 2026 | [Release Notes 2.0.0](Release%E2%80%90Notes%E2%80%902.0.0) |
+| **1.0.0** | Baseline | Not assigned retrospectively | No separate historical release notes were published |
 
-## After the release
-
-Once deployment is confirmed, this page will be updated to show **2.0.0 as the current production version**. The confirmed release date will also be recorded in [Release History](Release-History).
+The EU Data Act B2C service was already live before we introduced consistent versioning. We use **1.0.0** to identify that previous production state. This does not mean that the service originally launched with version 1.0.0.
 
 We publish only confirmed production changes as released. For information about ongoing technical problems, see [Known Issues](Known-Issues).
 
